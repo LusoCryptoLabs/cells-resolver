@@ -55,5 +55,10 @@
     "@ckb-ccc/spore": "1.6.9",
     "ccc-1-23": "npm:@ckb-ccc/core@1.23.0",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "ethers": {
+      "ws": "^8.23.4"
+    }
   }
 }
